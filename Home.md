@@ -15,7 +15,7 @@ Welcome to the Wiki documentation of the `snakeATAC` pipeline! [<img src="https:
 3. [Reads mapping](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/03.-Reads-mapping)
 4. [Conversion of CRAM-to-BAM](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/04.-Conversion-of-CRAM‐to‐BAM)
 5. [Basic ATAC analyses](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/05.-Basic-ATAC-analyses)
-6. [TF footprint](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/06.-GC-bias-correction)
+6. [TF footprint](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/06.-TF-footprint)
 7. [SNP and InDel detection](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/07.-SNP-and-InDel-detection)
 8. [Copy Number Variation detection](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/08.-Copy-Number-Variation-detection)
 9. [Example for testing](https://github.com/sebastian-gregoricchio/snakeATAC/wiki/09.-Example-for-testing)
